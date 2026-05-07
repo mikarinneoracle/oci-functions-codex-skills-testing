@@ -1,0 +1,14 @@
+{
+	"name": "hellofn",
+    "version": "1.0.0",
+	"description": "example function",
+	"main": "func.js",
+	"author": "",
+	"license": "Apache-2.0",
+	"dependencies": {
+		"@fnproject/fdk": ">=0.0.98",
+		"adm-zip": "^0.5.16",
+		"oci-sdk": "^2.117.0",
+		"oracledb": "^6.9.0"
+	}
+}
